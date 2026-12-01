@@ -8,7 +8,7 @@ This repository is a standalone Angular 22 application demonstrating signal-base
 with the JSONPlaceholder API.
 
 - Use Node.js 24 as specified by `.nvmrc`.
-- Use Bun 1.3.14 for dependency management and repository scripts.
+- Use Bun 1.4.5 for dependency management and repository scripts.
 - The application uses standalone components, zoneless change detection, and `ChangeDetectionStrategy.OnPush`.
 - Routes lazy-load components and bind route and query parameters to signal inputs.
 - UI code uses Angular Material, component CSS, a custom Material theme, and Tailwind CSS.

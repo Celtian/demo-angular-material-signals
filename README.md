@@ -11,7 +11,7 @@
 
 ## 🛠️ Instalation
 
-Definitelly works with Node `v24.0.2` & Bun `1.3.14`
+Definitelly works with Node `v24.0.2` & Bun `1.4.5`
 
 ```
 bun install
